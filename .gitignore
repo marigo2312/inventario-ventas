@@ -1,0 +1,10 @@
+# Credenciales locales (se crea copiando config/config.example.php)
+config/config.php
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+nbproject/private/
+*.log
