@@ -1,8 +1,8 @@
-# 📦 Inventario & Ventas
+# Inventario & Ventas
 
 Sistema web para controlar el **inventario** de un negocio pequeño y registrar **ventas** con ticket imprimible. Proyecto académico desarrollado con PHP, MySQL, HTML, CSS y JavaScript, pensado para correr localmente con **XAMPP**.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Autenticación** con sesiones y contraseñas cifradas (`password_hash`), con dos roles:
   - `admin`: gestiona productos y categorías.
@@ -13,7 +13,7 @@ Sistema web para controlar el **inventario** de un negocio pequeño y registrar 
 - **Nueva venta**: buscador en vivo (fetch + JSON), carrito dinámico en JavaScript y descuento automático de stock.
 - **Historial de ventas** con filtro por rango de fechas y **ticket** imprimible.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | Capa | Tecnología |
 |------|-----------|
@@ -23,7 +23,7 @@ Sistema web para controlar el **inventario** de un negocio pequeño y registrar 
 | Entorno | XAMPP, VS Code |
 | Control de versiones | Git y GitHub |
 
-## 🔒 Buenas prácticas aplicadas
+## Buenas prácticas aplicadas
 
 - Consultas **preparadas** (PDO) contra inyección SQL.
 - Escape de salida con `htmlspecialchars` y `textContent` en JS contra XSS.
@@ -33,7 +33,7 @@ Sistema web para controlar el **inventario** de un negocio pequeño y registrar 
 - El servidor **no confía** en precios ni cantidades enviados por el navegador: los vuelve a leer de la base de datos.
 - Credenciales fuera del repositorio (`config/config.php` está en `.gitignore`).
 
-## 🚀 Instalación con XAMPP
+## Instalación con XAMPP
 
 1. Instala [XAMPP](https://www.apachefriends.org/) y enciende **Apache** y **MySQL**.
 2. Copia la carpeta del proyecto en `C:\xampp\htdocs\inventario-ventas` (en Linux/macOS: `/opt/lampp/htdocs/`).
@@ -48,9 +48,7 @@ Sistema web para controlar el **inventario** de un negocio pequeño y registrar 
 | `admin` | `admin123` | Administrador |
 | `vendedor` | `vendedor123` | Vendedor |
 
-> ⚠️ Son credenciales de demostración. Cámbialas si vas a publicar el sistema en un servidor real.
-
-## 🗂️ Estructura
+## Estructura
 
 ```
 inventario-ventas/
@@ -69,7 +67,7 @@ inventario-ventas/
 └── README.md
 ```
 
-## 🗃️ Modelo de datos
+## Modelo de datos
 
 ```
 usuarios ──< ventas ──< detalle_venta >── productos >── categorias
@@ -78,7 +76,7 @@ usuarios ──< ventas ──< detalle_venta >── productos >── categori
 - `ventas` guarda el total y quién la hizo.
 - `detalle_venta` guarda el **precio al momento de la venta**, así los reportes no cambian si el precio se modifica después.
 
-## 🧭 Ideas para seguir mejorándolo
+## Ideas para seguir mejorándolo
 
 - Administración de usuarios (crear, editar, cambiar contraseña).
 - Reporte de ventas en PDF o CSV.
@@ -86,12 +84,12 @@ usuarios ──< ventas ──< detalle_venta >── productos >── categori
 - Movimientos de inventario (entradas de mercancía).
 - Pruebas automatizadas con PHPUnit.
 
-## 👩‍💻 Autora
+## Autora
 
 **María de Jesús Rivera Gómez**
 Ingeniería en Sistemas Computacionales · Instituto Tecnológico de Orizaba
 GitHub: [@marigo2312](https://github.com/marigo2312)
 
-## 📄 Licencia
+## Licencia
 
 Distribuido bajo licencia MIT. Consulta el archivo `LICENSE`.
